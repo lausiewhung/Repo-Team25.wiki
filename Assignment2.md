@@ -52,3 +52,8 @@ Ali|572698|15|9|13|16|5|5
 789456|Abu|20|8|14|14|13|18
 789456|Abu|18|9|13|15|14|17
 789456|Abu|19|7|14|13|15|19
+
+**Video presentation **：
+
+**Reference**
+Staff Report.Employee Evaluation Checklist.(March 23, 2001).Retrieved from https://www.workforce.com/2001/03/23/employee-evaluation-checklist/
