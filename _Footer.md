@@ -1,16 +1,9 @@
-**formID**|**formName**|**studName**|**matricNo**|**semester**|**session**|**organization**|**SectA**|**SectB**|**Total**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-1001|Lecturer Evaluation Form|Tan Sze Yun|239333|8|A181|Microsoft Corporation|25|46|71
-1002|Lecturer Evaluation Form|Yew Chian Li|254357|8|A181|Google|23|41|64
-1003|Lecturer Evaluation Form|Yap Wei Jian|253070|7|A181|IBM|20|43|63
-1004|Lecturer Evaluation Form|Na Yong Teck|254989|7|A181|Oracle Corporation|20|37|57
-1005|Lecturer Evaluation Form|Lee Kai QI|244892|8|A181|Youtube|24|39|63
-
-
-**lecName**|**lecID**|**TotalA**|**TotalB**|**TotalC**|**TotalD**|**TotalE**|**TotalF**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-Ali|572698|15|10|14|18|9|5
-Ali|572698|14|9|13|19|7|2
-Ali|572698|13|7|15|17|8|3
-Ali|572698|12|8|12|15|6|4
-Ali|572698|15|9|13|16|5|5
+# PRAK01
+## UNF
+**formID**|**formName**|**semester**|**session**|**StaffID**|**StaffName**|**StudName**|**MatricNo**|**Organization**|**TA**|**TB**|**TC**|**TD**|**TE**|**TF**|**SA**|**SB**|**T**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+2001|Organization Evaluation Form|8|A181|789456|Abu|Tan Sze Yun|239333|Microsoft Corporation|18|9|14|15|14|19|27|62|89
+2002|Organization Evaluation Form|8|A181|789456|Abu|Yew Chian Li|254357|Google|17|7|15|14|15|20|24|64|88
+2003|Organization Evaluation Form|7|A181|789456|Abu|Yap Wei Jian|253070|IBM|20|8|14|14|13|18|28|59|87
+2004|Organization Evaluation Form|7|A181|789456|Abu|Na Yong Teck|254989|Oracle Corporation|18|9|13|15|14|17|27|86|113
+2005|Organization Evaluation Form|8|A181|789456|Abu|Lee Kai QI|244892|Youtube|19|7|14|13|15|19|26|61|87
