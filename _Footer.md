@@ -1,5 +1,6 @@
 ## PRAK01
 ![PRAK01](https://github.com/lausiewhung/Repo-Team25/blob/master/PRAK01.png)
+## PRAK02
 ![PRAK02](https://github.com/lausiewhung/Repo-Team25/blob/master/PRAK02.png)
 **Reference**
 
