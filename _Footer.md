@@ -1,6 +1,6 @@
 ## PRAK01
 ![PRAK01](https://github.com/lausiewhung/Repo-Team25/blob/master/PRAK01.png)
-
+![PRAK02](https://github.com/lausiewhung/Repo-Team25/blob/master/PRAK02.png)
 **Reference**
 
 LA SIERRA UNIVERSITY.STUDENT EMPLOYEE PERFORMANCE EVALUATION (p.10). Retrieved from https://lasierra.edu/fileadmin/documents/human-resources/forms-students/student-employee-performance-evaluation.pdf
@@ -10,5 +10,3 @@ Waterloo. Retrieved from https://uwaterloo.ca/co-operative-education/sites/ca.co
 
 Performance Evaluation Form –SAMPLE (p.4). Retrieved from https://www.cdc.gov/globalhealth/healthprotection/fetp/fetpdevhandbook/curriculum_and_training/performance_eval_form.pdf
 
-## PRAK02
-[PRAK02](https://github.com/lausiewhung/Repo-Team25/blob/master/PRAK02.png)
