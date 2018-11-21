@@ -8,7 +8,7 @@
 1004|Lecturer Evaluation Form|7|A181|Na Yong Teck|254989|Oracle Corporation|Ali|572698|12|8|12|15|6|4|20|37|57
 1005|Lecturer Evaluation Form|8|A181|Lee Kai QI|244892|Youtube|Ali|572698|15|9|13|16|5|5|24|39|63
 
-
+### 1NF
 **formID**|**formName**|**studName**|**matricNo**|**semester**|**session**|**organization**|**SectA**|**SectB**|**Total**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 1001|Lecturer Evaluation Form|Tan Sze Yun|239333|8|A181|Microsoft Corporation|25|46|71
