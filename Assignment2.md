@@ -37,13 +37,13 @@ Ali|572698|15|9|13|16|5|5
 2005|Organization Evaluation Form|8|A181|789456|Abu|Lee Kai QI|244892|Youtube|19|7|14|13|15|19|26|61|87
 
 ### 1NF
-
-formID	formName	semester	session	StudName	MatricNo	Organization	SA	SB	T
-2001	Organization Evaluation Form	8	A181	Tan Sze Yun	239333	Microsoft Corporation	27	62	89
-2002	Organization Evaluation Form	8	A181	Yew Chian Li	254357	Google	24	64	88
-2003	Organization Evaluation Form	7	A181	Yap Wei Jian	253070	IBM	28	59	87
-2004	Organization Evaluation Form	7	A181	Na Yong Teck	254989	Oracle Corporation	27	59	86
-2005	Organization Evaluation Form	8	A181	Lee Kai QI	244892	Youtube	26	61	87
+**formID**|**formName**|**semester**|**session**|**StudName**|**MatricNo**|**Organization**|**SA**|**SB**|**T**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+2001|Organization Evaluation Form|8|A181|Tan Sze Yun|239333|Microsoft Corporation|27|62|89
+2002|Organization Evaluation Form|8|A181|Yew Chian Li|254357|Google|24|64|88
+2003|Organization Evaluation Form|7|A181|Yap Wei Jian|253070|IBM|28|59|87
+2004|Organization Evaluation Form|7|A181|Na Yong Teck|254989|Oracle Corporation|27|59|86
+2005|Organization Evaluation Form|8|A181|Lee Kai QI|244892|Youtube|26|61|87
 
 **StaffID**|**StaffName**|**TA**|**TB**|**TC**|**TD**|**TE**|**TF**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
