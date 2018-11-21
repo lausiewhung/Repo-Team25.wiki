@@ -1,1 +1,1 @@
-![PRAK01](https://drive.google.com/file/d/1VdvgRHyT1hXCRn-OoUEs5iPOqP9vXyw1/view)
+![PRAK01](file:///C:/Users/yvonne/Desktop/PRAK01.png)
