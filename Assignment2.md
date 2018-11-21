@@ -1,5 +1,3 @@
- ##PRAK02
- ##UNF
 **formID**|**formName**|**semester**|**session**|**studName**|**matricNo**|**organization**|**lecName**|**lecID**|**TotalA**|**TotalB**|**TotalC**|**TotalD**|**TotalE**|**TotalF**|**SectA**|**SectB**|**Total**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 1001|Lecturer Evaluation Form|8|A181|Tan Sze Yun|239333|Microsoft Corporation|Ali|572698|15|10|14|18|9|5|25|46|71
