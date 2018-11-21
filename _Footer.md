@@ -1,1 +1,1 @@
-![PRAK01](file:///C:/Users/yvonne/Desktop/PRAK01.png)
+![PRAK01](https://github.com/lausiewhung/Repo-Team25/blob/master/PRAK01.png)
