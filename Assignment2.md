@@ -71,6 +71,42 @@ Ali|572698|15|9|13|16|5|5
 | 254989   | Na Yong Teck | 7        | A181    | Oracle Corporation    |
 | 244892   | Lee Kai QI   | 8        | A181    | Youtube               |
 
+| StaffID | StaffName | MatricNo | TA | TB | TC | TD | TE | TF |
+|---------|-----------|----------|----|----|----|----|----|----|
+| 789456  | Abu       | 239333   | 18 | 9  | 14 | 15 | 14 | 19 |
+| 789456  | Abu       | 254357   | 17 | 7  | 15 | 14 | 15 | 20 |
+| 789456  | Abu       | 253070   | 20 | 8  | 14 | 14 | 13 | 18 |
+| 789456  | Abu       | 254989   | 18 | 9  | 13 | 15 | 14 | 17 |
+| 789456  | Abu       | 244892   | 19 | 7  | 14 | 13 | 15 | 19 |
+
+### 3NF
+| formID | formName                     | MatricNo | StaffID | SA | SB | T  |
+|--------|------------------------------|----------|---------|----|----|----|
+| 2001   | Organization Evaluation Form | 239333   | 789456  | 27 | 62 | 89 |
+| 2002   | Organization Evaluation Form | 254357   | 789456  | 24 | 64 | 88 |
+| 2003   | Organization Evaluation Form | 253070   | 789456  | 28 | 59 | 87 |
+| 2004   | Organization Evaluation Form | 254989   | 789456  | 27 | 59 | 86 |
+| 2005   | Organization Evaluation Form | 244892   | 789456  | 26 | 61 | 87 |
+
+| matricNo | studName     | semester | session | organization          |
+|----------|--------------|----------|---------|-----------------------|
+| 239333   | Tan Sze Yun  | 8        | A181    | Microsoft Corporation |
+| 254357   | Yew Chian Li | 8        | A181    | Google                |
+| 253070   | Yap Wei Jian | 7        | A181    | IBM                   |
+| 254989   | Na Yong Teck | 7        | A181    | Oracle Corporation    |
+| 244892   | Lee Kai QI   | 8        | A181    | Youtube               |
+
+| MatricNo | TA | TB | TC | TD | TE | TF |
+|----------|----|----|----|----|----|----|
+| 239333   | 18 | 9  | 14 | 15 | 14 | 19 |
+| 254357   | 17 | 7  | 15 | 14 | 15 | 20 |
+| 253070   | 20 | 8  | 14 | 14 | 13 | 18 |
+| 254989   | 18 | 9  | 13 | 15 | 14 | 17 |
+| 244892   | 19 | 7  | 14 | 13 | 15 | 19 |
+
+| StaffID | StaffName |
+|---------|-----------|
+| 789456  | Abu       |
 
 **Video presentation** : https://www.youtube.com/watch?v=QZQSv_8wnjk&feature=youtu.be
 
