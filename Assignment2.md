@@ -53,6 +53,16 @@ Ali|572698|15|9|13|16|5|5
 789456|Abu|18|9|13|15|14|17
 789456|Abu|19|7|14|13|15|19
 
+### 2NF
+|        |                              |          |         |    |    |    | 
+|--------|------------------------------|----------|---------|----|----|----| 
+| formID | formName                     | MatricNo | StaffID | SA | SB | T  | 
+| 2001   | Organization Evaluation Form | 239333   | 789456  | 27 | 62 | 89 | 
+| 2002   | Organization Evaluation Form | 254357   | 789456  | 24 | 64 | 88 | 
+| 2003   | Organization Evaluation Form | 253070   | 789456  | 28 | 59 | 87 | 
+| 2004   | Organization Evaluation Form | 254989   | 789456  | 27 | 59 | 86 | 
+| 2005   | Organization Evaluation Form | 244892   | 789456  | 26 | 61 | 87 | 
+
 **Video presentation** : https://www.youtube.com/watch?v=QZQSv_8wnjk&feature=youtu.be
 
 **Reference**
