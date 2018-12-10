@@ -63,8 +63,13 @@ Ali|572698|15|9|13|16|5|5
 | 2004   | Organization Evaluation Form | 254989   | 789456  | 27 | 59 | 86 |
 | 2005   | Organization Evaluation Form | 244892   | 789456  | 26 | 61 | 87 | 
 
-
-
+| matricNo | studName     | semester | session | organization          |
+|----------|--------------|----------|---------|-----------------------|
+| 239333   | Tan Sze Yun  | 8        | A181    | Microsoft Corporation |
+| 254357   | Yew Chian Li | 8        | A181    | Google                |
+| 253070   | Yap Wei Jian | 7        | A181    | IBM                   |
+| 254989   | Na Yong Teck | 7        | A181    | Oracle Corporation    |
+| 244892   | Lee Kai QI   | 8        | A181    | Youtube               |
 
 
 **Video presentation** : https://www.youtube.com/watch?v=QZQSv_8wnjk&feature=youtu.be
