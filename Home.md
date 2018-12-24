@@ -957,8 +957,136 @@ public class PRAK01 {
 
 ```
 ![image](https://user-images.githubusercontent.com/43137896/50398513-26065380-07b3-11e9-8320-35928d8b985c.png)
+
+### Update Netbeans 
 ```
+package update;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+
+public class Update {
+
+   
+   public static void main( String args[] ) {
+      Connection c = null;
+      Statement stmt = null;
+      try {
+         Class.forName("org.postgresql.Driver");
+         c = DriverManager
+            .getConnection("jdbc:postgresql://localhost:5432/PRAK01",
+            "postgres", "death4444");
+         c.setAutoCommit(false);
+         System.out.println("Opened database successfully");
+
+         stmt = c.createStatement();
+         String sql = "UPDATE evaluation_info set total_a = 18 where evaluate_id=2;";
+         stmt.executeUpdate(sql);
+         c.commit();
+
+         ResultSet rs = stmt.executeQuery( "SELECT * FROM evaluation_info;" );
+         while ( rs.next() ) {
+            int evaluate_id = rs.getInt("evaluate_id");
+           int  matric_no = rs.getInt("matric_no");
+            int total_a  = rs.getInt("total_a");
+            int total_b =rs.getInt("total_b");
+            int total_c =rs.getInt("total_c");
+            int total_d =rs.getInt("total_d");
+            int total_e =rs.getInt("total_e");
+            int total_f =rs.getInt("total_f");
+            
+           
+            System.out.println( "evaluate_id = " + evaluate_id );
+            System.out.println( "MatricNo = " + matric_no );
+            System.out.println( "total_a = " + total_a);
+            System.out.println( "total_b = " + total_b);
+            System.out.println( "total_c = " + total_c);
+            System.out.println( "total_d = " + total_d);
+            System.out.println( "total_e = " + total_e);
+            System.out.println( "total_f = " + total_f);
+            
+
+            System.out.println();
+         }
+         rs.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+   }
+}
+![image](https://user-images.githubusercontent.com/43137896/50398621-06bbf600-07b4-11e9-9024-4846bdd23d3c.png)
+
+### Delete Netbeans
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package remove;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class Remove {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Connection c = null;
+      Statement stmt = null;
+     
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            String sql = "DELETE FROM STUDENTS where STUDENT_NAME = 'NA YONG TECK';";
+            stmt.executeUpdate(sql);
+            c.commit();
+            
+            ResultSet rs = stmt.executeQuery( "SELECT * FROM STUDENTS;" );
+            
+            while ( rs.next() ) {
+                String matric = rs.getString("MATRIC_NO");
+                String name = rs.getString("STUDENT_NAME");
+                String sem = rs.getString("SEMESTER");
+                String sess = rs.getString("SESSION");
+                String org = rs.getString("ORGANISATION");
+                System.out.println( "Matric No. = " + matric );
+            System.out.println( "Name = " + name );
+            System.out.println( "Semester = " + sem );
+            System.out.println( "Session = " + sess );
+            System.out.println( "Organisation = " + org );
+            System.out.println();
+         }
+         rs.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+   }
+    }
+![image](https://user-images.githubusercontent.com/43137896/50398645-26ebb500-07b4-11e9-99b3-b1b97d3e0d46.png)
+
+
 ```
 ```
 ```
