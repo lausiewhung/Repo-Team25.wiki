@@ -1724,6 +1724,7 @@ public class InsertlecInfo {
     System.out.println("Records created successfully");
     }
 }
+```
 
 ## REMOVE
 ```
@@ -1794,6 +1795,7 @@ public class Remove2 {
 }
 
 ```
+
 ## Update
 ```
 /*
