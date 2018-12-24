@@ -303,14 +303,287 @@ public class InsertC {
 
 ```
 
+## INSERT D
+
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package insertd;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class InsertD {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+       Connection c = null; 
+        Statement stmt= null;
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            
+            String total_D = "INSERT INTO D (D_ID,MATRIC_NO,D_MARK) "
+                      + " VALUES('d1','239333','15');";
+            stmt.executeUpdate(total_D);
+        
+            total_D = "INSERT INTO D (D_ID,MATRIC_NO,D_MARK) "
+                      + " VALUES('d2','254357','14');";
+            stmt.executeUpdate(total_D);
+        
+            total_D = "INSERT INTO D (D_ID,MATRIC_NO,D_MARK) "
+                      + " VALUES('d3','253070','14');";
+            stmt.executeUpdate(total_D);
+        
+            total_D = "INSERT INTO D (D_ID,MATRIC_NO,D_MARK) "
+                          + " VALUES('d4','254989','15');";
+            stmt.executeUpdate(total_D);
+        
+            total_D = "INSERT INTO D (D_ID,MATRIC_NO,D_MARK) "
+                      + " VALUES('d5','244892','13');";
+            stmt.executeUpdate(total_D);
+        
+        stmt.close();
+        c.commit();
+        c.close();
+    }
+    catch (ClassNotFoundException | SQLException e) 
+  {
+       System.err.println(e.getClass().getName()+": "+e.getMessage());
+       System.exit(0);
+  }
+        System.out.println("Records created successfully");
+}     
+    }
+    
 ```
+
+## INSERT E
+
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package inserte;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class InsertE {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Connection c = null; 
+        Statement stmt= null;
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            
+            String total_E = "INSERT INTO E (E_ID,MATRIC_NO,E_MARK) "
+                      + " VALUES('e1','239333','14');";
+            stmt.executeUpdate(total_E);
+        
+            total_E = "INSERT INTO E (E_ID,MATRIC_NO,E_MARK) "
+                      + " VALUES('e2','254357','15');";
+            stmt.executeUpdate(total_E);
+        
+            total_E = "INSERT INTO E (E_ID,MATRIC_NO,E_MARK) "
+                      + " VALUES('e3','253070','13');";
+            stmt.executeUpdate(total_E);
+        
+            total_E = "INSERT INTO E (E_ID,MATRIC_NO,E_MARK) "
+                          + " VALUES('e4','254989','14');";
+            stmt.executeUpdate(total_E);
+        
+            total_E = "INSERT INTO E (E_ID,MATRIC_NO,E_MARK) "
+                      + " VALUES('e5','244892','15');";
+            stmt.executeUpdate(total_E);
+        
+        stmt.close();
+        c.commit();
+        c.close();
+    }
+    catch (ClassNotFoundException | SQLException e) 
+  {
+       System.err.println(e.getClass().getName()+": "+e.getMessage());
+       System.exit(0);
+  }
+        System.out.println("Records created successfully");
+    }
+    
+}
+
 ```
+
+## INSERT F
+
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package insertf;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class InsertF {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Connection c = null; 
+        Statement stmt= null;
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            
+            String total_F = "INSERT INTO F (F_ID,MATRIC_NO,F_MARK) "
+                      + " VALUES('f1','239333','19');";
+            stmt.executeUpdate(total_F);
+        
+            total_F = "INSERT INTO F (F_ID,MATRIC_NO,F_MARK) "
+                      + " VALUES('f2','254357','20');";
+            stmt.executeUpdate(total_F);
+        
+            total_F = "INSERT INTO F (F_ID,MATRIC_NO,F_MARK) "
+                      + " VALUES('f3','253070','18');";
+            stmt.executeUpdate(total_F);
+        
+            total_F = "INSERT INTO F (F_ID,MATRIC_NO,F_MARK) "
+                          + " VALUES('f4','254989','17');";
+            stmt.executeUpdate(total_F);
+        
+            total_F = "INSERT INTO F (F_ID,MATRIC_NO,F_MARK) "
+                      + " VALUES('f5','244892','19');";
+            stmt.executeUpdate(total_F);
+        
+        stmt.close();
+        c.commit();
+        c.close();
+    }
+    catch (ClassNotFoundException | SQLException e) 
+  {
+       System.err.println(e.getClass().getName()+": "+e.getMessage());
+       System.exit(0);
+  }
+        System.out.println("Records created successfully");
+    }
+    
+}
+
 ```
+
+## INSERT STAFF INFO
+
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package insertstaffinfo;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class InsertStaffInfo {
+
+    public static void main(String[] args) {
+     Connection c = null; 
+   Statement stmt= null;
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            
+            String Staff = "INSERT INTO STAFF (STAFF_ID,MATRIC_NO,STAFF_NAME) "
+                      + " VALUES('789456(1)','239333','ABU');";
+        stmt.executeUpdate(Staff);
+       
+        Staff = "INSERT INTO STAFF (STAFF_ID,MATRIC_NO,STAFF_NAME) "
+                      + " VALUES('789456(2)','254357','ABU');";
+        stmt.executeUpdate(Staff);
+        
+        Staff = "INSERT INTO STAFF (STAFF_ID,MATRIC_NO,STAFF_NAME) "
+                      + " VALUES('789456(3)','253070','ABU');";
+        stmt.executeUpdate(Staff);
+        
+        Staff = "INSERT INTO STAFF (STAFF_ID,MATRIC_NO,STAFF_NAME) "
+                      + " VALUES('789456(4)','254989','ABU');";
+        stmt.executeUpdate(Staff);
+        
+        Staff = "INSERT INTO STAFF (STAFF_ID,MATRIC_NO,STAFF_NAME) "
+                      + " VALUES('789456(5)','244892','ABU');";
+        stmt.executeUpdate(Staff);
+        
+        stmt.close();
+        c.commit();
+        c.close();
+    }
+    catch (ClassNotFoundException | SQLException e) 
+  {
+       System.err.println(e.getClass().getName()+": "+e.getMessage());
+       System.exit(0);
+  }
+        System.out.println("Records created successfully");
+}
+    
+}
+
 ```
+
+
 ```
 ```
 ```
