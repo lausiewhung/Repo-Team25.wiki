@@ -823,9 +823,11 @@ INSERT INTO STUDENT_INFO(MATRIC_NO,STUD_NAME,SEMESTER,SESSION,ORGANIZATION)
 	SELECT * FROM STUDENT_INFO;
 
 ```
-### OUTOUT
 ![image](https://user-images.githubusercontent.com/43137896/50398306-72509400-07b1-11e9-8053-d1848e73f6e8.png)
+
 ![image](https://user-images.githubusercontent.com/43137896/50398369-f7d44400-07b1-11e9-9fbc-e81a152e3ca4.png)
+
+![image](https://user-images.githubusercontent.com/43137896/50398390-24885b80-07b2-11e9-84ee-9eeb4c892877.png)
 
 ```
 ```
