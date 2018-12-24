@@ -1860,22 +1860,272 @@ public class Update2 {
    }
     }
     
+```
 
+# Insert PgAdmin4 (PRAK02)
+### Database:postgres
+```
+CREATE TABLE STUDENT_INFO(
+		MATRIC_NO INT PRIMARY KEY,
+		STUD_NAME VARCHAR(255),
+		SEMESTER INT,
+		SESSION VARCHAR(4),
+		ORGANIZATION VARCHAR(255)
+	);
+	
+	INSERT INTO STUDENT_INFO(MATRIC_NO,STUD_NAME,SEMESTER,SESSION,ORGANIZATION)
+	VALUES('239333','Tan Sze Yun','8','A181','Microsoft Corporation'),
+	('254357','Yew Chian Li','8','A181','Google'),
+	('253070','Yap Wei Jian','7','A181','IBM'),
+	('254989','Na Yong Teck','7','A181','Oracle Corporation'),
+	('244892','Lee Kai Qi','8','A181','YouTube');
+	
+	SELECT * FROM STUDENT_INFO;
+```
+![image](https://user-images.githubusercontent.com/43137896/50399152-53093500-07b8-11e9-95ff-324399d4a077.png)
+
+## LECTURER INFO
+```
+CREATE TABLE LECT_INFO(
+		LECT_ID INT PRIMARY KEY,
+		LECT_NAME VARCHAR(255)
+	);
+INSERT INTO LECT_INFO(LECT_ID, LECT_NAME)
+	VALUES('572698','ALI');
+	
+	SELECT * FROM LECT_INFO;
+```
+![image](https://user-images.githubusercontent.com/43137896/50399173-7c29c580-07b8-11e9-83a9-9e3ceb6eed79.png)
+
+## EVALUATION INFO
+```
+CREATE TABLE L_EVALUATION_INFO(
+		L_EVALUATE_ID INT,
+		MATRIC_NO INT,
+		TOTAL_A INT,
+		TOTAL_B INT,
+		TOTAL_C INT,
+		TOTAL_D INT,
+		TOTAL_E INT,
+		TOTAL_F INT,
+		PRIMARY KEY (L_EVALUATE_ID),
+		FOREIGN KEY (MATRIC_NO) REFERENCES STUDENT_INFO(MATRIC_NO)
+	);
+INSERT INTO L_EVALUATION_INFO(L_EVALUATE_ID,MATRIC_NO,TOTAL_A,TOTAL_B,TOTAL_C,TOTAL_D,TOTAL_E,TOTAL_F)
+	VALUES('1','239333','15','10','14','18','9','5'),
+	('2','254357','14','9','13','19','7','2'),
+	('3','253070','13','7','15','17','8','3'),
+	('4','254989','12','8','12','15','6','4'),
+	('5','244892','15','9','13','16','5','5');
+	
+	SELECT * FROM L_EVALUATION_INFO;
+```
+![image](https://user-images.githubusercontent.com/43137896/50399222-d3c83100-07b8-11e9-912c-9203804229f6.png)
+
+## FORM INFO
+```
+CREATE TABLE FORM_INFO(
+		FORM_ID INT,
+		FORM_NAME VARCHAR(255),
+		MATRIC_NO INT,
+		LECT_ID INT,
+		SECTION_A INT,
+		SECTION_B INT,
+		TOTAL INT,
+		PRIMARY KEY (FORM_ID),
+		FOREIGN KEY (MATRIC_NO) REFERENCES STUDENT_INFO(MATRIC_NO),
+		FOREIGN KEY (LECT_ID) REFERENCES LECT_INFO(LECT_ID)
+		);
+		
+		INSERT INTO FORM_INFO(FORM_ID,FORM_NAME,MATRIC_NO,LECT_ID,SECTION_A,SECTION_B,TOTAL)
+		VALUES('1001','Lecturer Evaluation Form','239333','572698','25','46','71'),
+		('1002','Lecturer Evaluation Form','254357','572698','23','41','64'),
+		('1003','Lecturer Evaluation Form','253070','572698','20','43','63'),
+		('1004','Lecturer Evaluation Form','254989','572698','20','37','57'),
+		('1005','Lecturer Evaluation Form','244892','572698','24','39','63');
+		
+		SELECT * FROM FORM_INFO;
+```
+![image](https://user-images.githubusercontent.com/43137896/50399247-fb1efe00-07b8-11e9-8414-121af77b209e.png)
+
+## Read NetBeans (PRAK02)
+```
+package prak02;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+
+public class PRAK01 {
+   public static void main( String args[] ) {
+      Connection c = null;
+      Statement stmt = null;
+      try {
+         Class.forName("org.postgresql.Driver");
+         c = DriverManager
+        .getConnection("jdbc:postgresql://localhost:5432/PRAK01",
+            "postgres", "death4444");
+
+         c.setAutoCommit(false);
+         System.out.println("Opened database successfully");
+
+         stmt = c.createStatement();
+         ResultSet rs = stmt.executeQuery( "SELECT * FROM student_info;" );
+         while ( rs.next() ) {
+            int MatricNo = rs.getInt("matric_no");
+            String StudentName = rs.getString("stud_name");
+            int  Semester  = rs.getInt("semester");
+            String  Session = rs.getString("session");
+            String Organization = rs.getString("organization");
+            System.out.println( "MatricNo= " + MatricNo );
+            System.out.println( "StudentName = " + StudentName );
+            System.out.println( "Semester = " + Semester );
+            System.out.println( "Session = " + Session );
+            System.out.println( "Organization = " + Organization );
+            System.out.println();
+         }
+         rs.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+   }
+}
 
 ```
+![image](https://user-images.githubusercontent.com/43137896/50399261-1e49ad80-07b9-11e9-8489-b2e36070bd0f.png)
+
+## Update Netbeans
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package update2;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class Update2 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+         Connection c = null;
+      Statement stmt = null;
+     
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            String sql = "UPDATE STUDENTS set ORGANISATION = 'DELL' where STUDENT_NAME = 'YEW CHIAN LI';";
+            stmt.executeUpdate(sql);
+            c.commit();
+            
+            ResultSet rs = stmt.executeQuery( "SELECT * FROM STUDENTS;" );
+            
+            while ( rs.next() ) {
+                String matric = rs.getString("MATRIC_NO");
+                String name = rs.getString("STUDENT_NAME");
+                String sem = rs.getString("SEMESTER");
+                String sess = rs.getString("SESSION");
+                String org = rs.getString("ORGANISATION");
+                System.out.println( "Matric No. = " + matric );
+            System.out.println( "Name = " + name );
+            System.out.println( "Semester = " + sem );
+            System.out.println( "Session = " + sess );
+            System.out.println( "Organisation = " + org );
+            System.out.println();
+         }
+         rs.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+   }
+
 ```
+
+## Delete Netbeans
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package remove2;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class Remove2 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Connection c = null;
+      Statement stmt = null;
+      try {
+         Class.forName("org.postgresql.Driver");
+         c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak2",
+            "postgres", "1Abcdefgh");
+         System.out.println("Opened database successfully");
+         c.setAutoCommit(false);
+            stmt= c.createStatement();
+            
+            String sql = "DELETE FROM STUDENTS where STUDENT_NAME = 'LEE KAI QI';";
+            stmt.executeUpdate(sql);
+            c.commit();
+            
+            ResultSet rs = stmt.executeQuery( "SELECT * FROM STUDENTS;" );
+            
+            while ( rs.next() ) {
+                String matric = rs.getString("MATRIC_NO");
+                String name = rs.getString("STUDENT_NAME");
+                String sem = rs.getString("SEMESTER");
+                String sess = rs.getString("SESSION");
+                String org = rs.getString("ORGANISATION");
+                System.out.println( "Matric No. = " + matric );
+            System.out.println( "Name = " + name );
+            System.out.println( "Semester = " + sem );
+            System.out.println( "Session = " + sess );
+            System.out.println( "Organisation = " + org );
+            System.out.println();
+         }
+         rs.close();
+         stmt.close();
+         c.close();
+        
+
+   } catch (Exception e) {
+         e.printStackTrace();
+         System.err.println(e.getClass().getName()+": "+e.getMessage());
+         System.exit(0);
+      }
+
 ```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
-```
+
