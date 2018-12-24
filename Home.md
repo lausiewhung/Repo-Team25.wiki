@@ -873,13 +873,41 @@ CREATE TABLE EVALUATION_INFO(
 ```
 ![image](https://user-images.githubusercontent.com/43137896/50398431-88128900-07b2-11e9-98fc-b753a01e0170.png)
 
-![image](https://user-images.githubusercontent.com/43137896/50398431-88128900-07b2-11e9-98fc-b753a01e0170.png)
-
 ![image](https://user-images.githubusercontent.com/43137896/50398435-919bf100-07b2-11e9-9c90-2acf8f068f37.png)
 
+![image](https://user-images.githubusercontent.com/43137896/50398471-cad46100-07b2-11e9-9b9a-bbb8bae1bcfa.png)
+
 
 ```
+CREATE TABLE FORM_INFO(
+		FORM_ID INT,
+		FORM_NAME VARCHAR(255),
+		MATRIC_NO INT,
+		STAFF_ID INT,
+		SECTION_A INT,
+		SECTION_B INT,
+		TOTAL INT,
+		PRIMARY KEY (FORM_ID),
+		FOREIGN KEY (MATRIC_NO) REFERENCES STUDENT_INFO(MATRIC_NO),
+		FOREIGN KEY (STAFF_ID) REFERENCES STAFF_INFO(STAFF_ID)
+		);
+		
+		INSERT INTO FORM_INFO(FORM_ID,FORM_NAME,MATRIC_NO,STAFF_ID,SECTION_A,SECTION_B,TOTAL)
+		VALUES('2001','Organization Evaluation Form','239333','789456','27','62','89'),
+		('2002','Organization Evaluation Form','254357','789456','24','64','88'),
+		('2003','Organization Evaluation Form','253070','789456','28','59','87'),
+		('2004','Organization Evaluation Form','254989','789456','27','59','86'),
+		('2005','Organization Evaluation Form','244892','789456','26','61','87');
+		
+		SELECT * FROM FORM_INFO;
+
 ```
+![image](https://user-images.githubusercontent.com/43137896/50398482-e50e3f00-07b2-11e9-9780-f6e01eaa40af.png)
+
+![image](https://user-images.githubusercontent.com/43137896/50398487-ea6b8980-07b2-11e9-821c-45ea1e92724d.png)
+
+![image](https://user-images.githubusercontent.com/43137896/50398489-ef303d80-07b2-11e9-8a47-ed207e8f5ffb.png)
+
 ```
 ```
 ```
