@@ -583,13 +583,211 @@ public class InsertStaffInfo {
 
 ```
 
+## INSERT STUDENT INFO
 
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package insertstudentinfo;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class InsertStudentInfo {
+
+    public static void main(String[] args) {
+   Connection c = null; 
+   Statement stmt= null;
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            String Student = "INSERT INTO STUDENTS (MATRIC_NO,STUDENT_NAME,SEMESTER, SESSION,ORGANISATION) "
+                      + " VALUES('239333','TAN SZE YUN','8','A181','MICROSOFT CORPORATION');";
+            stmt.executeUpdate(Student);
+        
+            Student = "INSERT INTO STUDENTS (MATRIC_NO,STUDENT_NAME,SEMESTER, SESSION,ORGANISATION) "
+                      + " VALUES('254357','YEW CHIAN LI','8','A181','GOOGLE');";
+            stmt.executeUpdate(Student);
+        
+            Student = "INSERT INTO STUDENTS (MATRIC_NO,STUDENT_NAME,SEMESTER, SESSION,ORGANISATION) "
+                      + " VALUES('253070','YAP WEI JIAN','7','A181','IBM');";
+            stmt.executeUpdate(Student);
+        
+            Student = "INSERT INTO STUDENTS (MATRIC_NO,STUDENT_NAME,SEMESTER, SESSION,ORGANISATION) "
+                      + " VALUES('254989','NA YONG TECK','8','A181','ORACLE CORPORATION');";
+            stmt.executeUpdate(Student);
+       
+        
+            Student = "INSERT INTO STUDENTS (MATRIC_NO,STUDENT_NAME,SEMESTER, SESSION,ORGANISATION) "
+                      + " VALUES('244892','LEE KAI QI','8','A181','YOUTUBE');";
+            stmt.executeUpdate(Student);
+        
+        stmt.close();
+        c.commit();
+        c.close();
+    }
+    catch (ClassNotFoundException | SQLException e) 
+  {
+       System.err.println(e.getClass().getName()+": "+e.getMessage());
+       System.exit(0);
+  }
+        System.out.println("Records created successfully");
+}
+    
+    }
+    
 ```
+
+## REMOVE
+
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package remove;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class Remove {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Connection c = null;
+      Statement stmt = null;
+     
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            String sql = "DELETE FROM STUDENTS where STUDENT_NAME = 'NA YONG TECK';";
+            stmt.executeUpdate(sql);
+            c.commit();
+            
+            ResultSet rs = stmt.executeQuery( "SELECT * FROM STUDENTS;" );
+            
+            while ( rs.next() ) {
+                String matric = rs.getString("MATRIC_NO");
+                String name = rs.getString("STUDENT_NAME");
+                String sem = rs.getString("SEMESTER");
+                String sess = rs.getString("SESSION");
+                String org = rs.getString("ORGANISATION");
+                System.out.println( "Matric No. = " + matric );
+            System.out.println( "Name = " + name );
+            System.out.println( "Semester = " + sem );
+            System.out.println( "Session = " + sess );
+            System.out.println( "Organisation = " + org );
+            System.out.println();
+         }
+         rs.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+   }
+    }
+    
 ```
+
+## UPDATE
+
 ```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package update;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class Update {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+         
+      Connection c = null;
+      Statement stmt = null;
+     
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            String sql = "UPDATE STUDENTS set ORGANISATION = 'DELL' where STUDENT_NAME = 'TAN SZE YUN';";
+            stmt.executeUpdate(sql);
+            c.commit();
+            
+            ResultSet rs = stmt.executeQuery( "SELECT * FROM STUDENTS;" );
+            
+            while ( rs.next() ) {
+                String matric = rs.getString("MATRIC_NO");
+                String name = rs.getString("STUDENT_NAME");
+                String sem = rs.getString("SEMESTER");
+                String sess = rs.getString("SESSION");
+                String org = rs.getString("ORGANISATION");
+                System.out.println( "Matric No. = " + matric );
+            System.out.println( "Name = " + name );
+            System.out.println( "Semester = " + sem );
+            System.out.println( "Session = " + sess );
+            System.out.println( "Organisation = " + org );
+            System.out.println();
+         }
+         rs.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+   }
+    }
+    
 ```
+
+# Insert PgAdmin4
+### Database:postgres
 ```
 ```
 ```
