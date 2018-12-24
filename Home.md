@@ -1,5 +1,5 @@
-#PRAK01
-##CREATE TABLE
+# PRAK01
+## CREATE TABLE
 
 ```
 /*
@@ -165,4 +165,173 @@ public class InsertA {
         System.out.println("Records created successfully");
 }
 }
+```
+## INSERT B
+
+```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package insertb;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class InsertB {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Connection c = null; 
+        Statement stmt= null;
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            
+        String total_B = "INSERT INTO B (B_ID,MATRIC_NO,B_MARK) "
+                      + " VALUES('b1','239333','9');";
+        stmt.executeUpdate(total_B);
+        
+        total_B = "INSERT INTO B (B_ID,MATRIC_NO,B_MARK) "
+                      + " VALUES('b2','254357','7');";
+        stmt.executeUpdate(total_B);
+        
+        total_B = "INSERT INTO B (B_ID,MATRIC_NO,B_MARK) "
+                      + " VALUES('b3','253070','8');";
+        stmt.executeUpdate(total_B);
+        
+        total_B = "INSERT INTO B (B_ID,MATRIC_NO,B_MARK) "
+                      + " VALUES('b4','254989','9');";
+        stmt.executeUpdate(total_B);
+        
+        total_B = "INSERT INTO B (B_ID,MATRIC_NO,B_MARK) "
+                      + " VALUES('b5','244892','7');";
+        stmt.executeUpdate(total_B);
+        
+        stmt.close();
+        c.commit();
+        c.close();
+    }
+       catch (ClassNotFoundException | SQLException e) 
+  {
+       System.err.println(e.getClass().getName()+": "+e.getMessage());
+       System.exit(0);
+  }
+        System.out.println("Records created successfully");
+}     
+    }
+    
+```
+
+## INSERT C
+
+```
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package insertc;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+/**
+ *
+ * @author HP
+ */
+public class InsertC {
+
+    public static void main(String[] args) {
+     Connection c = null; 
+        Statement stmt= null;
+        try 
+        {
+            Class.forName("org.postgresql.Driver");
+            c = DriverManager.getConnection("jdbc:postgresql://localhost:5432/prak","postgres", "1Abcdefgh");
+            System.out.println("Opened database successfully");
+            c.setAutoCommit(false);
+            stmt= c.createStatement();
+            
+            String total_C = "INSERT INTO C (C_ID,MATRIC_NO,C_MARK) "
+                      + " VALUES('c1','239333','14');";
+            stmt.executeUpdate(total_C);
+        
+            total_C = "INSERT INTO C (C_ID,MATRIC_NO,C_MARK) "
+                      + " VALUES('c2','254357','15');";
+            stmt.executeUpdate(total_C);
+        
+            total_C = "INSERT INTO C (C_ID,MATRIC_NO,C_MARK) "
+                      + " VALUES('c3','253070','14');";
+            stmt.executeUpdate(total_C);
+        
+            total_C = "INSERT INTO C (C_ID,MATRIC_NO,C_MARK) "
+                          + " VALUES('c4','254989','13');";
+            stmt.executeUpdate(total_C);
+        
+            total_C = "INSERT INTO C (C_ID,MATRIC_NO,C_MARK) "
+                      + " VALUES('c5','244892','14');";
+            stmt.executeUpdate(total_C);
+        
+        stmt.close();
+        c.commit();
+        c.close();
+    }
+    catch (ClassNotFoundException | SQLException e) 
+  {
+       System.err.println(e.getClass().getName()+": "+e.getMessage());
+       System.exit(0);
+  }
+        System.out.println("Records created successfully");
+}     
+}
+
+```
+
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
 ```
