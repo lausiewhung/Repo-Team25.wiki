@@ -908,8 +908,55 @@ CREATE TABLE FORM_INFO(
 
 ![image](https://user-images.githubusercontent.com/43137896/50398489-ef303d80-07b2-11e9-8a47-ed207e8f5ffb.png)
 
+### Read NetBeans
 ```
+package prak01;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.Statement;
+
+public class PRAK01 {
+   public static void main( String args[] ) {
+      Connection c = null;
+      Statement stmt = null;
+      try {
+         Class.forName("org.postgresql.Driver");
+         c = DriverManager
+        .getConnection("jdbc:postgresql://localhost:5432/PRAK01",
+            "postgres", "death4444");
+
+         c.setAutoCommit(false);
+         System.out.println("Opened database successfully");
+
+         stmt = c.createStatement();
+         ResultSet rs = stmt.executeQuery( "SELECT * FROM student_info;" );
+         while ( rs.next() ) {
+            int MatricNo = rs.getInt("matric_no");
+            String StudentName = rs.getString("stud_name");
+            int  Semester  = rs.getInt("semester");
+            String  Session = rs.getString("session");
+            String Organization = rs.getString("organization");
+            System.out.println( "MatricNo= " + MatricNo );
+            System.out.println( "StudentName = " + StudentName );
+            System.out.println( "Semester = " + Semester );
+            System.out.println( "Session = " + Session );
+            System.out.println( "Organization = " + Organization );
+            System.out.println();
+         }
+         rs.close();
+         stmt.close();
+         c.close();
+      } catch ( Exception e ) {
+         System.err.println( e.getClass().getName()+": "+ e.getMessage() );
+         System.exit(0);
+      }
+      System.out.println("Operation done successfully");
+   }
+}
+
 ```
+![image](https://user-images.githubusercontent.com/43137896/50398513-26065380-07b3-11e9-8320-35928d8b985c.png)
 ```
 ```
 ```
