@@ -786,10 +786,45 @@ public class Update {
     
 ```
 
-# Insert PgAdmin4
+# Insert PgAdmin4 (PRAK01)
 ### Database:postgres
 ```
+CREATE TABLE STUDENT_INFO(
+		MATRIC_NO INT PRIMARY KEY,
+		STUD_NAME VARCHAR(255),
+		SEMESTER INT,
+		SESSION VARCHAR(4),
+		ORGANIZATION VARCHAR(255)
+	);
+INSERT INTO STUDENT_INFO(MATRIC_NO,STUD_NAME,SEMESTER,SESSION,ORGANIZATION)
+	VALUES('239333','Tan Sze Yun','8','A181','Microsoft Corporation'),
+	('254357','Yew Chian Li','8','A181','Google'),
+	('253070','Yap Wei Jian','7','A181','IBM'),
+	('254989','Na Yong Teck','7','A181','Oracle Corporation'),
+	('244892','Lee Kai Qi','8','A181','YouTube');
+	
+	SELECT * FROM STUDENT_INFO;
+
+
+CREATE TABLE STUDENT_INFO(
+		MATRIC_NO INT PRIMARY KEY,
+		STUD_NAME VARCHAR(255),
+		SEMESTER INT,
+		SESSION VARCHAR(4),
+		ORGANIZATION VARCHAR(255)
+	);
+INSERT INTO STUDENT_INFO(MATRIC_NO,STUD_NAME,SEMESTER,SESSION,ORGANIZATION)
+	VALUES('239333','Tan Sze Yun','8','A181','Microsoft Corporation'),
+	('254357','Yew Chian Li','8','A181','Google'),
+	('253070','Yap Wei Jian','7','A181','IBM'),
+	('254989','Na Yong Teck','7','A181','Oracle Corporation'),
+	('244892','Lee Kai Qi','8','A181','YouTube');
+	
+	SELECT * FROM STUDENT_INFO;
+
 ```
+![image](https://user-images.githubusercontent.com/43137896/50398306-72509400-07b1-11e9-8053-d1848e73f6e8.png)
+
 ```
 ```
 ```
