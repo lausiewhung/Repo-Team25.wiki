@@ -96,4 +96,6 @@ public class CreateTable1 {
   System.out.println("Table created successfully");
     }
     
-}`
+}
+
+`
