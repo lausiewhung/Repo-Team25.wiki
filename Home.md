@@ -1,7 +1,7 @@
 #PRAK01
 ##CREATE TABLE
 
-`
+```
 /*
  * To change this license header, choose License Headers in Project Properties.
  * To change this template file, choose Tools | Templates
@@ -97,7 +97,7 @@ public class CreateTable1 {
     
 }
 
-`
+```
 
 ## INSERT A
 
