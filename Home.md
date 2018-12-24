@@ -93,6 +93,4 @@ public class CreateTable2 {
   System.out.println("Table created successfully");
     }
     }
-    
-
-`
+    `
