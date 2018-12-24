@@ -101,7 +101,8 @@ public class CreateTable1 {
 
 ## INSERT A
 
-`/*
+```
+/*
  * To change this license header, choose License Headers in Project Properties.
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
@@ -164,4 +165,4 @@ public class InsertA {
         System.out.println("Records created successfully");
 }
 }
-`
+```
