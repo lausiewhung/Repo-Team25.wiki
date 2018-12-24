@@ -1022,6 +1022,7 @@ public class Update {
 ![image](https://user-images.githubusercontent.com/43137896/50398621-06bbf600-07b4-11e9-9024-4846bdd23d3c.png)
 
 ### Delete Netbeans
+
 ```
 /*
  * To change this license header, choose License Headers in Project Properties.
@@ -1084,10 +1085,10 @@ public class Remove {
       System.out.println("Operation done successfully");
    }
     }
+```
 ![image](https://user-images.githubusercontent.com/43137896/50398645-26ebb500-07b4-11e9-99b3-b1b97d3e0d46.png)
 
 
-```
 ```
 ```
 ```
