@@ -830,9 +830,54 @@ INSERT INTO STUDENT_INFO(MATRIC_NO,STUD_NAME,SEMESTER,SESSION,ORGANIZATION)
 ![image](https://user-images.githubusercontent.com/43137896/50398390-24885b80-07b2-11e9-84ee-9eeb4c892877.png)
 
 ```
+CREATE TABLE STAFF_INFO(
+		STAFF_ID INT PRIMARY KEY,
+		STAFF_NAME VARCHAR(255)
+	);
+	
+	INSERT INTO STAFF_INFO(STAFF_ID,STAFF_NAME)
+	VALUES('789456','ABU');
+	
+	SELECT * FROM STAFF_INFO;
+
 ```
+![image](https://user-images.githubusercontent.com/43137896/50398408-539ecd00-07b2-11e9-8274-c8e8bdf94001.png)
+
+![image](https://user-images.githubusercontent.com/43137896/50398414-61ece900-07b2-11e9-8f8d-68f7835d3bd1.png)
+
+![image](https://user-images.githubusercontent.com/43137896/50398419-6ca77e00-07b2-11e9-8f3d-d32e7eabf49c.png)
+
 ```
+CREATE TABLE EVALUATION_INFO(
+		EVALUATE_ID INT,
+		MATRIC_NO INT,
+		TOTAL_A INT,
+		TOTAL_B INT,
+		TOTAL_C INT,
+		TOTAL_D INT,
+		TOTAL_E INT,
+		TOTAL_F INT,
+		PRIMARY KEY (EVALUATE_ID),
+		FOREIGN KEY (MATRIC_NO) REFERENCES STUDENT_INFO(MATRIC_NO)
+	);
+	
+	INSERT INTO EVALUATION_INFO(EVALUATE_ID,MATRIC_NO,TOTAL_A,TOTAL_B,TOTAL_C,TOTAL_D,TOTAL_E,TOTAL_F)
+	VALUES('1','239333','18','9','14','15','14','19'),
+	('2','254357','17','7','15','14','15','20'),
+	('3','253070','20','8','14','14','13','18'),
+	('4','254989','18','9','13','15','14','17'),
+	('5','244892','19','7','14','13','15','19');
+	
+	SELECT * FROM EVALUATION_INFO;
+
 ```
+![image](https://user-images.githubusercontent.com/43137896/50398431-88128900-07b2-11e9-98fc-b753a01e0170.png)
+
+![image](https://user-images.githubusercontent.com/43137896/50398431-88128900-07b2-11e9-98fc-b753a01e0170.png)
+
+![image](https://user-images.githubusercontent.com/43137896/50398435-919bf100-07b2-11e9-9c90-2acf8f068f37.png)
+
+
 ```
 ```
 ```
