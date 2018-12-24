@@ -1,6 +1,6 @@
 # CREATE TABLE
 
-`/*
+`
  * To change this license header, choose License Headers in Project Properties.
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
@@ -80,8 +80,7 @@ public class CreateTable2 {
     stmt.executeUpdate(total_F);
        
        stmt.close();
-       c.close();
-     
+       c.close(); 
   } 
   
   catch (ClassNotFoundException | SQLException e) 
