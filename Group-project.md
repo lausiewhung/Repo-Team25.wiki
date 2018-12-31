@@ -2132,4 +2132,5 @@ public class Remove2 {
 [Youtube](https://youtu.be/nf0ZeALzYq0)
 
 Reference
+
 Database UNF, 1NF, 2NF, 3NF https://www.studytonight.com/dbms/database-normalization.php
